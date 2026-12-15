@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WonderBlocks | Joyful Toys for Kids Under 5</title>
+  <!-- Google Fonts: Fredoka for playful headings, Nunito for clean readability -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navigation Header -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="#" class="logo">
+        <span class="logo-badge">WB</span> WonderBlocks
+      </a>
+
+      <!-- Desktop Menu -->
+      <nav class="nav-links" id="navLinks">
+        <a href="#hero">Home</a>
+        
+        <!-- Interactive Dropdown Menu -->
+        <div class="dropdown" id="ageDropdown">
+          <button class="dropdown-btn" id="dropdownToggle" aria-expanded="false">
+            Shop by Age <span class="arrow">▾</span>
+          </button>
+          <div class="dropdown-menu" id="dropdownMenu">
+            <a href="#toy-1" class="dropdown-item">6 – 12 Months (Sensory)</a>
+            <a href="#toy-3" class="dropdown-item">1 – 2 Years (Motor Skills)</a>
+            <a href="#toy-5" class="dropdown-item">2 – 3 Years (Sorting & Shapes)</a>
+            <a href="#toy-7" class="dropdown-item">3 – 5 Years (Creative Play)</a>
+          </div>
+        </div>
+
+        <a href="#catalog">All Toys</a>
+        <button class="btn-outline" id="safetyPanelBtn">Safety Promise</button>
+      </nav>
+
+      <!-- Mobile Hamburger Button -->
+      <button class="hamburger" id="hamburgerBtn" aria-label="Toggle Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="container hero-content">
+      <span class="pill-badge">100% Non-Toxic • Ages 0 to 5 Only</span>
+      <h1>Big Imaginations Start With Little Hands</h1>
+      <p>
+        Thoughtfully crafted wooden and soft-touch toys designed to spark curiosity, 
+        motor skills, and endless giggles during your child’s first five years.
+      </p>
+      <a href="#catalog" class="btn-primary">Explore Our 8 Classics ↓</a>
+    </div>
+    <!-- Decorative floating CSS blobs -->
+    <div class="blob blob-yellow"></div>
+    <div class="blob blob-coral"></div>
+    <div class="blob blob-teal"></div>
+  </section>
+
+  <!-- Zig-Zag Toy Catalog Section -->
+  <main class="catalog-section" id="catalog">
+    <div class="container">
+      <div class="section-header">
+        <h2>Our Early Years Collection</h2>
+        <p>Click <strong>"Full Specifications"</strong> on any toy to inspect safety certifications, dimensions, and materials.</p>
+      </div>
+
+      <!-- TOY 1: Left Image / Right Text -->
+      <article class="zigzag-row" id="toy-1">
+        <div class="toy-image-card bg-sky">
+          <span class="age-tag">6+ Months</span>
+          <img src="https://images.unsplash.com/photo-1596461404969-9ae70f2830c1?auto=format&fit=crop&w=700&q=80" alt="Rainbow Wooden Stacking Rings" />
+        </div>
+        <div class="toy-info">
+          <span class="category-label">Fine Motor & Color Recognition</span>
+          <h3>1. Sunny Rainbow Stacker</h3>
+          <p class="toy-desc">
+            Seven smooth, chunky beechwood rings coated in water-based pastel pigments. 
+            Designed with a flexible safety center post that bends gently if tumbled on.
+          </p>
+          <ul class="quick-specs">
+            <li><strong>Age Group:</strong> 6 – 18 Months</li>
+            <li><strong>Material:</strong> FSC-Certified Beechwood</li>
+            <li><strong>Pieces:</strong> 8 Pieces (Base + 7 Rings)</li>
+          </ul>
+          <button class="btn-secondary open-modal-btn" data-toy="0">Full Specifications</button>
+        </div>
+      </article>
+
+      <!-- TOY 2: Right Image / Left Text (Reversed via CSS) -->
+      <article class="zigzag-row reverse" id="toy-2">
+        <div class="toy-image-card bg-peach">
+          <span class="age-tag">12+ Months</span>
+          <img src="https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?auto=format&fit=crop&w=700&q=80" alt="Wooden Pull-Along Puppy" />
+        </div>
+        <div class="toy-info">
+          <span class="category-label">Balance & Walking Confidence</span>
+          <h3>2. Barnaby Pull-Along Pup</h3>
+          <p class="toy-desc">
+            A cheerful waddling companion with silicone-rimmed wheels that glide silently 
+            across hardwood floors without leaving scratches. Encourages early walkers!
+          </p>
+          <ul class="quick-specs">
+            <li><strong>Age Group:</strong> 12 – 30 Months</li>
+            <li><strong>Cord Length:</strong> Child-safe 18 cm pull cord</li>
+            <li><strong>Weight:</strong> 420 grams</li>
+          </ul>
+          <button class="btn-secondary open-modal-btn" data-toy="1">Full Specifications</button>
+        </div>
+      </article>
+
+      <!-- TOY 3: Left Image / Right Text -->
+      <article class="zigzag-row" id="toy-3">
+        <div class="toy-image-card bg-mint">
+          <span class="age-tag">18+ Months</span>
+          <img src="https://images.unsplash.com/photo-1587654780291-39c9404d746b?auto=format&fit=crop&w=700&q=80" alt="Pastel Sensory Building Blocks" />
+        </div>
+        <div class="toy-info">
+          <span class="category-label">Spatial Awareness & Balance</span>
+          <h3>3. Cloud-Soft Castle Blocks</h3>
+          <p class="toy-desc">
+            A 24-piece set of rounded geometric blocks featuring gentle rattle cores and 
+            velvet-matte finishes so tiny fingers can grip and stack without slipping.
+          </p>
+          <ul class="quick-specs">
+            <li><strong>Age Group:</strong> 18 Months – 4 Years</li>
+            <li><strong>Pieces:</strong> 24 Extra-Large Blocks</li>
+            <li><strong>Min Block Size:</strong> 4.5 cm (Choke-safe)</li>
+          </ul>
+          <button class="btn-secondary open-modal-btn" data-toy="2">Full Specifications</button>
+        </div>
+      </article>
+
+      <!-- TOY 4: Right Image / Left Text -->
+      <article class="zigzag-row reverse" id="toy-4">
+        <div class="toy-image-card bg-lemon">
+          <span class="age-tag">18+ Months</span>
+          <img src="https://images.unsplash.com/photo-1566576912321-d58ddd7a6088?auto=format&fit=crop&w=700&q=80" alt="Wooden Xylophone Musical Toy" />
+        </div>
+        <div class="toy-info">
+          <span class="category-label">Auditory & Rhythm Play</span>
+          <h3>4. Melody Meadow Xylophone</h3>
+          <p class="toy-desc">
+            Precision-tuned metal keys mounted on a solid maple frame produce warm, 
+            harmonious notes rather than harsh clangs. Includes two ball-tipped wooden mallets.
+          </p>
+          <ul class="quick-specs">
+            <li><strong>Age Group:</strong> 18 Months – 5 Years</li>
+            <li><strong>Scale:</strong> 8-Note Diatonic C-Major</li>
+            <li><strong>Finish:</strong> Organic Beeswax Polish</li>
+          </ul>
+          <button class="btn-secondary open-modal-btn" data-toy="3">Full Specifications</button>
+        </div>
+      </article>
+
+      <!-- TOY 5: Left Image / Right Text -->
+      <article class="zigzag-row" id="toy-5">
+        <div class="toy-image-card bg-lavender">
+          <span class="age-tag">2+ Years</span>
+          <img src="https://images.unsplash.com/photo-1618842676088-c4d48a6a7c9d?auto=format&fit=crop&w=700&q=80" alt="Wooden Shape Sorter Cube" />
+        </div>
+        <div class="toy-info">
+          <span class="category-label">Problem Solving & Logic</span>
+          <h3>5. Safari Shape-Sorter House</h3>
+          <p class="toy-desc">
+            Twelve chunky animal and geometric blocks fit into matching cutouts on the roof 
+            and walls. Features a magnetic lift-off roof for frustration-free retrieval.
+          </p>
+          <ul class="quick-specs">
+            <li><strong>Age Group:</strong> 2 – 4 Years</li>
+            <li><strong>Dimensions:</strong> 20 × 18 × 19 cm</li>
+            <li><strong>Pieces:</strong> 12 Shapes + Sorting House</li>
+          </ul>
+          <button class="btn-secondary open-modal-btn" data-toy="4">Full Specifications</button>
+        </div>
+      </article>
+
+      <!-- TOY 6: Right Image / Left Text -->
+      <article class="zigzag-row reverse" id="toy-6">
+        <div class="toy-image-card bg-sky">
+          <span class="age-tag">2+ Years</span>
+          <img src="https://images.unsplash.com/photo-1558060370-d644479cb6f7?auto=format&fit=crop&w=700&q=80" alt="Magnetic Wooden Train Set" />
+        </div>
+        <div class="toy-info">
+          <span class="category-label">Imaginative Storytelling</span>
+          <h3>6. Choo-Choo Express Wooden Train</h3>
+          <p class="toy-desc">
+            Four colorful magnetic carriages loaded with stackable cargo blocks. 
+            Enclosed safety magnets click together effortlessly from either direction.
+          </p>
+          <ul class="quick-specs">
+            <li><strong>Age Group:</strong> 2 – 5 Years</li>
+            <li><strong>Total Length:</strong> 44 cm assembled</li>
+            <li><strong>Compatibility:</strong> Fits standard wooden tracks</li>
+          </ul>
+          <button class="btn-secondary open-modal-btn" data-toy="5">Full Specifications</button>
+        </div>
+      </article>
+
+      <!-- TOY 7: Left Image / Right Text -->
+      <article class="zigzag-row" id="toy-7">
+        <div class="toy-image-card bg-peach">
+          <span class="age-tag">3+ Years</span>
+          <img src="https://images.unsplash.com/photo-1535572290543-960a8046f5af?auto=format&fit=crop&w=700&q=80" alt="Wooden Peg Puzzle Board" />
+        </div>
+        <div class="toy-info">
+          <span class="category-label">Pre-Writing Grip & Memory</span>
+          <h3>7. Woodland Chunky Peg Puzzle</h3>
+          <p class="toy-desc">
+            Extra-thick animal pieces stand upright on their own for pretend play and feature 
+            easy-grasp wooden knobs tailored to strengthen the pincer grasp.
+          </p>
+          <ul class="quick-specs">
+            <li><strong>Age Group:</strong> 3 – 5 Years</li>
+            <li><strong>Board Size:</strong> 30 × 22 cm</li>
+            <li><strong>Pieces:</strong> 9 Illustrated Woodland Animals</li>
+          </ul>
+          <button class="btn-secondary open-modal-btn" data-toy="6">Full Specifications</button>
+        </div>
+      </article>
+
+      <!-- TOY 8: Right Image / Left Text -->
+      <article class="zigzag-row reverse" id="toy-8">
+        <div class="toy-image-card bg-mint">
+          <span class="age-tag">3–5 Years</span>
+          <img src="https://images.unsplash.com/photo-1599623560574-39d485900c95?auto=format&fit=crop&w=700&q=80" alt="Junior Wooden Balance Bike" />
+        </div>
+        <div class="toy-info">
+          <span class="category-label">Gross Motor & Coordination</span>
+          <h3>8. Little Explorer Balance Trike</h3>
+          <p class="toy-desc">
+            An ultra-lightweight birchwood convertible trike-to-balance-bike with a 3-stage 
+            adjustable vegan-leather seat and puncture-proof EVA foam tires.
+          </p>
+          <ul class="quick-specs">
+            <li><strong>Age Group:</strong> 3 – 5 Years (Max 25 kg)</li>
+            <li><strong>Seat Height:</strong> Adjustable 32 – 38 cm</li>
+            <li><strong>Frame Weight:</strong> 2.6 kg</li>
+          </ul>
+          <button class="btn-secondary open-modal-btn" data-toy="7">Full Specifications</button>
+        </div>
+      </article>
+
+    </div>
+  </main>
+
+  <!-- Slide-Over Panel: Safety Promise -->
+  <div class="overlay" id="panelOverlay"></div>
+  <aside class="side-panel" id="safetyPanel" aria-hidden="true">
+    <div class="panel-header">
+      <h3>Our Under-5 Safety Standard</h3>
+      <button class="close-btn" id="closePanelBtn" aria-label="Close Panel">&times;</button>
+    </div>
+    <div class="panel-body">
+      <div class="safety-card">
+        <h4>🛡️ Zero Choking Hazards</h4>
+        <p>Every single component passes the official CPSC Small Parts Cylinder test for children under 36 months.</p>
+      </div>
+      <div class="safety-card">
+        <h4>🌿 100% Saliva-Safe Finishes</h4>
+        <p>We use only EN-71 certified water-based stains and organic beeswax—completely free from BPA, phthalates, and lead.</p>
+      </div>
+      <div class="safety-card">
+        <h4>🪵 Splinter-Free Craftsmanship</h4>
+        <p>Each edge is hand-sanded to a 4mm radius curve so active toddlers stay safe during energetic play.</p>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Modal Panel: Detailed Toy Specifications -->
+  <div class="modal" id="specModal" aria-hidden="true">
+    <div class="modal-content">
+      <button class="close-btn modal-close" id="closeModalBtn" aria-label="Close Modal">&times;</button>
+      <span class="pill-badge" id="modalAgeBadge">Age Badge</span>
+      <h3 id="modalTitle">Toy Name</h3>
+      <p id="modalSubtitle" class="modal-subtitle">Category</p>
+      
+      <table class="spec-table">
+        <tbody id="modalSpecBody">
+          <!-- Populated dynamically via JS -->
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p><strong>WonderBlocks Toy Co.</strong> — Crafted with joy for ages 0–5.</p>
+      <p class="footer-note">EN-71 & ASTM F963 Certified • Sustainably Sourced Timber</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
